@@ -20,4 +20,4 @@ Type 5: Multi-type
 - How does the app's performance (loading times, crash rates) correlate with user retention rates?
 ## Analytics  pipelin
 ## Architectural design
-## List of implementedfeatures
+## List of implemented features
