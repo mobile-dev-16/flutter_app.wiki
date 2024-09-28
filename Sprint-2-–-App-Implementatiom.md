@@ -1,20 +1,20 @@
 # Flutter App - Abel and Raul
 Type 1: App's Telemetry
-- What is the distribution of platforms where our app is installed?
+- What is the average loading time of the app from launch to the main page?
 ***
 Type 2: User experience 
-- How many taps does it take the user to create an order?
-- How frequently are users using the distance filter?
-- How often do users engage with the "Recommended Deals" section?
-- What percentage of users abandon their order process after selecting items but before completing the purchase?
+- Do users engage more with image-based listings or text-based listings?
+- Which user interface elements receive the most interaction?
+- How does user feel with app notifications during peak times of the day?
+- How many days have passed since each user’s last buy, and should we send personalized notifications to encourage re-engagement?
 ***
 Type 3: Feature Analysis
-- How many times per week does the user tap to buy food in a restaurant ?
+- How frequently do users use the "Order Again"?
 - Which filter options (e.g., price, cuisine type, distance) are most frequently used by users when searching for deals?
-- How often do users use the "Order Again" feature to repeat previous purchases?
+- Which app features are used less than once per week by active users?
 ***
 Type 4: Benefit from Data
-- Which types of food deals are most likely to be reserved by users?
+- At what times do users most frequently buy surplus food, and can we sell this non-personal aggregated data to logistics companies to optimize delivery services?
 ***
 Type 5: Multi-type
 - How does the app's performance (loading times, crash rates) correlate with user retention rates?
